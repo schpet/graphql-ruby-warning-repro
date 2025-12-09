@@ -50,3 +50,6 @@ group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end
+
+gem "graphql", "~> 2.5"
+gem "graphiql-rails", group: :development
