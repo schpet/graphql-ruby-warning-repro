@@ -27,5 +27,7 @@ module Types
     def test_field
       "Hello World!"
     end
+
+    field :internal_admin_users, resolver: Queries::InternalAdmin::UsersQuery
   end
 end
